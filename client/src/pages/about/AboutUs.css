@@ -1,0 +1,28 @@
+.body-container {
+  display: flex;
+  max-width: 1200px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.right-photo img {
+  max-width: 300px;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.left-text-content {
+  flex: 1;
+}
+
+.left-text-content>h1,
+.left-text-content>h2 {
+  color: #333;
+}
+
+.left-text-content>p {
+  color: #555;
+  line-height: 1.6;
+}

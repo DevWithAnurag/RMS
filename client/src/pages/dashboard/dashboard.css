@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.dashboard-container>.content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dashboard-container>.content>.left {
+    background: #005f65;
+    width: 607px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    padding: 10px;
+}
+
+.dashboard-container>.content>.left>.profile {
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-container>.content>.left>.profile>p {
+    font-size: 22px;
+    margin-right: 20px;
+    color: white;
+}
+
+.dashboard-container>.content>.left>.links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    justify-self: center;
+    align-items: center;
+}
+
+.dashboard-container>.content>.left>.links>a {
+    width: 90%;
+    text-decoration: none;
+    color: black;
+    font-size: large;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s;
+}
+
+.dashboard-container>.content>.left>.links>a:hover {
+    color: rgb(255, 255, 255);
+    background: #02393c;
+    transform: scale(1.1);
+}
+
+.dashboard-container>.content>.right {
+    width: 100%;
+}
+
+.right>.card {
+    border-radius: 20px;
+    padding: 20px;
+    /* width: 375px;
+    height: 310px; */
+}
+
+.ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ul>.li>.delete>button {
+    width: 120px;
+    height: 30px;
+    background-color: red;
+    color: white;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+
+.ul>.li {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    padding: 20px;
+    list-style-type: none;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    /* background-color: white; */
+    background-color: rgba(255, 255, 255, 0.844);
+    backdrop-filter: blur(20px);
+    width: 79rem;
+    transition: all 0.4s;
+}
+
+
+.ul>.li:hover {
+    transform: scale(1.1);
+}
+
+
+
+.right>.heading {
+    padding-top: 10px;
+    padding-left: 20px;
+}

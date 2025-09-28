@@ -1,0 +1,85 @@
+/* Body styling remains general as it affects the entire page */
+
+  /* .wmdashboard-container is the parent for the sidebar and content */
+  .wmdashboard-container {
+    display: flex;
+  }
+  
+  /* Sidebar styles inside the wmdashboard-container */
+  .wmdashboard-container .sidebar {
+    width: 274px;
+    background-color: #5d8f92;
+    color: white;
+    padding: 20px;
+    height: 150vh;
+    position: fixed;
+  }
+  
+  /* Sidebar header */
+  .wmdashboard-container .sidebar h2 {
+    text-align: center;
+  }
+  
+  /* Sidebar list inside the sidebar */
+  .wmdashboard-container .sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  /* Sidebar list items */
+  .wmdashboard-container .sidebar ul li {
+    padding: 10px;
+    margin: 10px 0;
+    background: #82b0dd;
+    cursor: pointer;
+    text-align: center;
+    font-size: 18px;
+    width: 240px;
+    height: 50px; 
+  }
+  
+  /* Hover effect for sidebar items */
+  .wmdashboard-container .sidebar ul li:hover {
+    background: #7de9eb;
+  }
+  
+  /* Content area styles within the wmdashboard-container */
+  .wmdashboard-container .content {
+    margin-left: 270px;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+        flex-direction: column;
+  }
+  
+  /* Card styling within the content area */
+  .wmdashboard-container .content .card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    width: 1429px;
+  }
+  
+  /* Content heading inside the content area */
+  .wmdashboard-container .content h1 {
+    margin-left: 2%;
+  }
+  
+
+  .wmdashboard-container .content h2,
+.wmdashboard-container .content p {
+  margin-left: 1.5%;
+  font-size: 20px;
+  color: #4f4444;
+}
+
+.add-options{
+    position: absolute;
+    left: 18rem;
+    top:35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
